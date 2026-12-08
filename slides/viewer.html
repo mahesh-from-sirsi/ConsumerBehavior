@@ -12,11 +12,12 @@ const catalog={
 1:{name:"Introduction to Consumer Behaviour",pages:148,file:"data/module-1.pdf"},
 2:{name:"Consumer Decision Making",pages:84,chunks:5},
 3:{name:"Individual Determinants of Consumer Behaviour",pages:89,chunks:11},
-4:{name:"Group Determinants of Consumer Behaviour",pages:79,chunks:6}
+4:{name:"Group Determinants of Consumer Behaviour",pages:79,chunks:6},
+5:{name:"Environmental Influences on Consumer Behaviour",pages:112,file:"data/CB-Module5-EnvironmentalInfluencesOnCB.pdf"}
 };
 const n=Number(new URLSearchParams(location.search).get("module"));
 const data=catalog[n],status=document.getElementById("status"),frame=document.getElementById("slideFrame"),input=document.getElementById("page"),download=document.getElementById("download"),previous=document.getElementById("prev"),next=document.getElementById("next");
-if(!data){status.classList.add("error");status.textContent="This presentation is not available. Modules 5 and 6 will be added later."}
+if(!data){status.classList.add("error");status.textContent="This presentation is not available. Module 6 will be added later."}
 else{
 document.title="Module "+n+" Slides | Consumer Behaviour";
 document.getElementById("heading").textContent="Module "+n+" · "+data.name;
