@@ -36,3 +36,26 @@ header.site-header .module-menu-panel strong{display:block;font-size:13px;color:
 header.site-header .module-menu-overview{border-top:1px solid #2a3d54!important;margin-top:4px}
 @media(max-width:650px){header.site-header .module-menu-panel{position:relative;top:auto;left:auto;margin-top:6px;box-shadow:none}header.site-header .nav{align-items:flex-start}}
 @media print{header.site-header{display:none!important}}
+
+/* Preserve contrast in the older exploratory widgets and model diagrams. */
+@media screen{
+:root{--card:#142238;--blue2:#20394a;--bluep:#20394a;--greenp:#203d36;--amberp:#3c3223;--purplep:#352b46;--redp:#462a34;--pink:#462a34;--violet:#352b46;--blue-ink:#a8cbff;--amber-ink:#f5c76a;--green-ink:#9be8ba;--violet-ink:#ceb1ff}
+body:not(.reader-page) :is(.unit,.tablewrap,.detail,.stepdetail,.answer,.stage,.model,.node,.info,.comparison,.quiz-q,.step,.stepbtn,.tab,.secondary,.flow div,.progress,.toolbar button,main nav button){background-color:#142238;color:#eaf1fa;border-color:#2a3d54}
+body:not(.reader-page) :is(.detail,.stepdetail,.answer,.tablewrap,.flow div,.node:hover,.node.active,.stage:hover,.stepbtn.selected,.step[aria-pressed=true],.toolbar button:hover){background-color:#20394a}
+body:not(.reader-page) :is(.info p,.info ul,.quiz-item label,.card p,.caption,figcaption,.hint,.tag,.disabled,footer){color:#b5c4d5}
+body:not(.reader-page) :is(.unit h2,article h3,.page summary){color:#59d7cd}
+body:not(.reader-page) :is(.tab[aria-selected=true],main nav button[aria-selected=true],.row .btn.primary){background:#59d7cd;color:#071b21;border-color:#59d7cd}
+body:not(.reader-page) :is(.feedback.good,.good:not(.callout)){color:#75dda8}
+body:not(.reader-page) :is(.callout.good,.answer.correct){background:#203d36;color:#bdebd1}
+body:not(.reader-page) :is(.answer.incorrect,.callout.pink){background:#462a34;color:#ffd3dc}
+body:not(.reader-page) :is(.warning,.callout.warning,.callout.gold,.gold){background:#3c3223;color:#f7e4b8}
+body:not(.reader-page) :is(.card.blue,.card.green,.card.amber,.card.purple,.card.red){background-color:#20394a}
+body:not(.reader-page) tr:nth-child(even) td{background:#192b42}
+body:not(.reader-page) .visual:not(:has(svg)){background-color:#142238}
+body:not(.reader-page) .visual:has(svg){color:#182333} /* Original embedded SVG labels retain their light canvas. */
+body:not(.reader-page) .chart figcaption{color:#c9d8e8}
+body:not(.reader-page) :is(.line button,.tools button,main button:not(.tab):not(.stage):not(.concept):not(.node):not(.step):not(.stepbtn)){border-color:#2a3d54}
+body.reader-page.dark :is(.line button,.line select){background:#273d54;color:#eaf1fa;border-color:#2a3d54}
+body.reader-page.dark .line button.primary{background:#59d7cd;color:#071b21}
+body.reader-page.dark .reading .active{background:#713f12;color:white}
+}
