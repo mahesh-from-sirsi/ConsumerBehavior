@@ -1,0 +1,7 @@
+Stage,Count,Share of visitors percent,Share of previous stage percent
+Visit,500,=B2/$B$2*100,=B2/B2*100
+Cart,200,=B3/$B$2*100,=B3/B2*100
+Checkout,120,=B4/$B$2*100,=B4/B3*100
+Order,72,=B5/$B$2*100,=B5/B4*100
+Cart-to-order,,=B5/B3*100,
+Checkout-to-order,,=B5/B4*100,

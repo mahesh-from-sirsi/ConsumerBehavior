@@ -1,0 +1,21 @@
+Volunteer ID,Mock design,Quality rating 1-5,Purchase intention 1-5,Risk reason
+P1,A,4,4,Functional
+P2,A,4,3,Financial
+P3,A,5,5,Time
+P4,A,3,4,Social
+P5,A,4,4,Functional
+P6,A,4,4,Functional
+P7,A,4,3,Financial
+P8,A,5,5,Time
+P9,A,3,4,Social
+P10,A,4,4,Functional
+P11,B,3,3,Functional
+P12,B,3,2,Financial
+P13,B,4,3,Time
+P14,B,2,4,Social
+P15,B,3,3,Functional
+P16,B,3,3,Functional
+P17,B,3,2,Financial
+P18,B,4,3,Time
+P19,B,2,4,Social
+P20,B,3,3,Functional

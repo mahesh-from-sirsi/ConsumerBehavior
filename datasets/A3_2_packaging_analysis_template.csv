@@ -1,0 +1,4 @@
+Version,Valid responses,Sum quality ratings,Mean quality,Sum intention ratings,Mean intention
+A,10,40,=C2/B2,40,=E2/B2
+B,10,30,=C3/B3,30,=E3/B3
+Difference,,,=D2-D3,,=F2-F3

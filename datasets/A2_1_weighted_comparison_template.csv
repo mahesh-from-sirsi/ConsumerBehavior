@@ -1,0 +1,6 @@
+Criterion,Weight percent,Option A score 1-5,Option B score 1-5,A weighted,B weighted
+Price,35,4,3,=B2*C2/100,=B2*D2/100
+Specifications,30,3,5,=B3*C3/100,=B3*D3/100
+Delivery,15,5,3,=B4*C4/100,=B4*D4/100
+Return and warranty,20,3,4,=B5*C5/100,=B5*D5/100
+Total,=SUM(B2:B5),,,=SUM(E2:E5),=SUM(F2:F5)

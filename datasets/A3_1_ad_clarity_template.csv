@@ -1,0 +1,4 @@
+Ad,Rating1,Rating2,Rating3,Rating4,Rating5,Mean
+Ad1,4,3,4,5,4,=AVERAGE(B2:F2)
+Ad2,3,4,3,4,3,=AVERAGE(B3:F3)
+Ad3,5,4,5,4,5,=AVERAGE(B4:F4)

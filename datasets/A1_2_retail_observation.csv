@@ -1,0 +1,17 @@
+Outlet,Observation,Category,Value or note
+Kirana,Assortment,Tea,2 brands
+Kirana,Pack sizes,Tea,10 and 50 g
+Kirana,Comparable unit price INR (10g pack),Tea,10
+Kirana,Payment,Tea,Cash and UPI
+Kirana,Promotion,Tea,No visible discount
+Kirana,Information,Tea,Printed labels
+Kirana,Complaint channel,Tea,Ask proprietor
+Kirana,Credit,Tea,Credit for known buyers
+Supermarket,Assortment,Tea,5 brands
+Supermarket,Pack sizes,Tea,10 50 and 100 g
+Supermarket,Comparable unit price INR (10g pack),Tea,10
+Supermarket,Payment,Tea,Cash card UPI
+Supermarket,Promotion,Tea,Shelf offer
+Supermarket,Information,Tea,Printed labels
+Supermarket,Complaint channel,Tea,Displayed return desk
+Supermarket,Credit,Tea,No observed credit

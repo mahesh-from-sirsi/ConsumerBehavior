@@ -1,0 +1,29 @@
+Metric,Input or formula,Unit
+Opening customers,1000,customers
+Retained opening cohort,750,customers
+New customers,200,customers
+Lost opening cohort,250,customers
+Acquisition expenditure,40000,INR
+Closing customers,=B2+B4-B5,customers
+Retention,=B3/B2*100,percent
+Churn,=B5/B2*100,percent
+Net growth,=(B7-B2)/B2*100,percent
+CAC,=B6/B4,INR
+A annual revenue,100000,INR
+A annual costs,95000,INR
+B annual revenue,60000,INR
+B annual costs,30000,INR
+A annual profit,=B12-B13,INR
+B annual profit,=B14-B15,INR
+A margin,=B16/B12*100,percent
+B margin,=B17/B14*100,percent
+Assumed years,3,years
+CAC per modelled customer,2000,INR
+Simple A CLV,=B16*B20-B21,INR
+Simple B CLV,=B17*B20-B21,INR
+Eligible tickets,100,tickets
+Resolved in SLA,76,tickets
+Resolution compliance,=B25/B24*100,percent
+Valid CSAT responses,50,responses
+Satisfied responses,35,responses
+CSAT,=B28/B27*100,percent

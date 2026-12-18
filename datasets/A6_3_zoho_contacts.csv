@@ -1,0 +1,11 @@
+First Name,Last Name,Customer Type,Main Concern,Total Spend,Description
+Asha,Rao,New,Price,250,Customer Type: New | Main Concern: Price | Total Spend: 250
+Bharat,Shetty,New,Trust,300,Customer Type: New | Main Concern: Trust | Total Spend: 300
+Chitra,Nair,New,Quality,450,Customer Type: New | Main Concern: Quality | Total Spend: 450
+Deepak,Kumar,Repeat,Price,1200,Customer Type: Repeat | Main Concern: Price | Total Spend: 1200
+Esha,Patil,Repeat,Time,1500,Customer Type: Repeat | Main Concern: Time | Total Spend: 1500
+Farhan,Ali,Repeat,Price,1800,Customer Type: Repeat | Main Concern: Price | Total Spend: 1800
+Gita,Hegde,Loyal,Quality,5200,Customer Type: Loyal | Main Concern: Quality | Total Spend: 5200
+Harish,Gowda,Loyal,Time,6400,Customer Type: Loyal | Main Concern: Time | Total Spend: 6400
+Isha,Jain,Inactive,Price,900,Customer Type: Inactive | Main Concern: Price | Total Spend: 900
+Jai,Menon,Inactive,Trust,700,Customer Type: Inactive | Main Concern: Trust | Total Spend: 700

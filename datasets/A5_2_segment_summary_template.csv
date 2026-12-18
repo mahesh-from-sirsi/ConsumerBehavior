@@ -1,0 +1,5 @@
+Segment,Count,Share percent
+Convenience,6,=B2/SUM(B$2:B$4)*100
+Value,6,=B3/SUM(B$2:B$4)*100
+Freshness,6,=B4/SUM(B$2:B$4)*100
+Total,=SUM(B2:B4),=SUM(C2:C4)

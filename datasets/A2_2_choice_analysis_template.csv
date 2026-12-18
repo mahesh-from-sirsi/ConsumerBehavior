@@ -1,0 +1,4 @@
+Group,Valid responses,Yes choices,Choice share percent
+A upfront total,10,7,=C2/B2*100
+B separately itemised,10,5,=C3/B3*100
+Difference percentage points,,,=D2-D3

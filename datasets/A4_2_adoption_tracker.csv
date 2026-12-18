@@ -1,0 +1,6 @@
+Week,Cumulative trials,Eligible regulars,Cumulative trial percent,New trials
+1,10,100,=B2/C2*100,=B2
+2,24,100,=B3/C3*100,=B3-B2
+3,42,100,=B4/C4*100,=B4-B3
+4,55,100,=B5/C5*100,=B5-B4
+5,61,100,=B6/C6*100,=B6-B5

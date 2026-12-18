@@ -1,0 +1,14 @@
+Deal label (replace RollNo),Contact,Stage,Amount INR,Status
+RollNo - Asha,Asha,Qualification,500,Open
+RollNo - Bharat,Bharat,Needs Analysis,800,Open
+RollNo - Isha,Isha,Proposal/Price Quote,1000,Open
+RollNo - Chitra,Chitra,Negotiation/Review,700,Open
+RollNo - Deepak,Deepak,Closed Won,1500,Won
+
+Metric,Result
+Total opportunities,=COUNTA(A2:A6)
+Total deal value,=SUM(D2:D6)
+Open deals,"=COUNTIF(E2:E6,""Open"")"
+Open deal value,"=SUMIF(E2:E6,""Open"",D2:D6)"
+Won deals,"=COUNTIF(E2:E6,""Won"")"
+Won value,"=SUMIF(E2:E6,""Won"",D2:D6)"

@@ -1,0 +1,5 @@
+Purchase factor,Count (edit from survey),Share percent
+Price,6,=B2/SUM(B$2:B$4)*100
+Durability,5,=B3/SUM(B$2:B$4)*100
+Convenience,4,=B4/SUM(B$2:B$4)*100
+Total,=SUM(B2:B4),=SUM(C2:C4)
