@@ -1,0 +1,7 @@
+"Stage","Count","Conversion from previous stage"
+"Visits","500",""
+"Carts","200","=B3/B2"
+"Checkout","120","=B4/B3"
+"Orders","72","=B5/B4"
+"Visit to order","","=B5/B2"
+"Cart to order","","=B5/B3"
